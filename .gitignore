@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.log
+.tools/
+tracktion_engine_source/
+native/build/
+headless-renders/
+masters/
+checkpoints/
+generated-macros/
+scripts/master-ambi-batch.ps1
+*.mastering-batch.json
+.env
+.env.*
+.vs/
+*.user
